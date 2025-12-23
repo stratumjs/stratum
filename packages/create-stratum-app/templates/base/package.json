@@ -1,0 +1,25 @@
+{
+  "name": "__PACKAGE_NAME__",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch ./app/main.ts",
+    "build": "tsc",
+    "start": "node ./dist/app/main.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@stratumjs/core": "^0.1.0",
+    "@stratumjs/discord": "^0.1.0",
+    "@stratumjs/plugin-discord-events": "^0.1.0",
+    "@stratumjs/plugin-logger": "^0.1.0"
+  },
+  "devDependencies": {
+    "@stratumjs/cli": "^0.1.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

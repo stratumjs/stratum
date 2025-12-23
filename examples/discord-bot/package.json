@@ -1,0 +1,19 @@
+{
+  "name": "discord-bot-example",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@stratumjs/core": "workspace:*",
+    "@stratumjs/discord": "workspace:*",
+    "@stratumjs/plugin-discord-events": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
